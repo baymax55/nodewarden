@@ -4,6 +4,7 @@
 
 <p align="center">
   Bitwarden-compatible server running on Cloudflare Workers
+  
 </p>
 
 <p align="center">
